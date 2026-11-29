@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mindosu — Ethiopian Freelance Marketplace. Work Together, Earn Together.">
+<title>Mindosu | Work Together, Earn Together</title>
+<style>
+:root{--green:#087f5b;--dark:#12352b;--gold:#f4b942;--paper:#f6faf8;--muted:#61736c}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:#172923}
+header{background:white;border-bottom:1px solid #e5eee9;position:sticky;top:0;z-index:5}
+nav{max-width:1080px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:25px;font-weight:800;color:var(--green);letter-spacing:-1px}.logo span{color:var(--gold)}
+.navright{display:flex;align-items:center;gap:12px}button,.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.lang{background:#edf5f1;color:var(--dark)}.primary{background:var(--green);color:white}.secondary{background:white;color:var(--green);border:1px solid #b9d9ca}
+.hero{background:linear-gradient(120deg,#0b6149,#0d8a62);color:white;padding:65px 20px}
+.hero-inner{max-width:1080px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
+.eyebrow{color:#d8f5e8;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.06;margin:14px 0}.hero p{font-size:18px;line-height:1.6;color:#e5fff3;max-width:600px}
+.hero-card{background:white;color:var(--dark);border-radius:18px;padding:24px;box-shadow:0 18px 45px #003d2b55}
+.hero-card h3{margin-top:0}.stat{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #e8f0ec}.stat:last-child{border:0}
+section{max-width:1080px;margin:auto;padding:45px 20px}.section-title{font-size:29px;margin:0 0 8px;color:var(--dark)}.sub{color:var(--muted);margin:0 0 25px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile,.job{background:white;border:1px solid #e4eee8;border-radius:14px;padding:20px}
+.tile .emoji{font-size:27px}.tile h3{margin:12px 0 6px}.tile p,.job p{color:var(--muted);line-height:1.45;margin:0}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.jobtop{display:flex;justify-content:space-between;gap:12px;align-items:start}.tag{background:#e9f6ef;color:var(--green);font-size:12px;padding:6px 9px;border-radius:20px;font-weight:700}.job h3{margin:0 0 8px}.job .pay{color:var(--green);font-weight:800;margin:14px 0}
+.cta{background:#e8f5ee;border-radius:18px;padding:30px;text-align:center}.cta h2{color:var(--dark);margin-top:0}
+footer{background:#102f26;color:#d8e9e1;padding:25px 20px;text-align:center}footer small{color:#a9c5b8}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+@media(max-width:720px){.hero-inner{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.jobs{grid-template-columns:1fr}.hero{padding:45px 20px}nav{padding:12px 14px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.logo{font-size:22px}.navright{gap:6px}button,.btn{padding:10px 12px}}
+</style>
+</head>
+<body>
+<header><nav>
+  <div class="logo">MINDO<span>SU</span></div>
+  <div class="navright"><button class="lang" id="languageButton" onclick="toggleLanguage()">አማርኛ</button><a class="btn primary" href="#join" data-en="Join Mindosu" data-am="Mindosu ይቀላቀሉ">Join Mindosu</a></div>
+</nav></header>
+<main>
+<div class="hero"><div class="hero-inner">
+ <div>
+  <div class="eyebrow" data-en="ETHIOPIAN FREELANCE MARKETPLACE" data-am="የኢትዮጵያ ፍሪላንስ የሥራ ገበያ">ETHIOPIAN FREELANCE MARKETPLACE</div>
+  <h1 data-en="Work Together.<br>Earn Together." data-am="በጋራ እንሥራ።<br>በጋራ እንደግ።">Work Together.<br>Earn Together.</h1>
+  <p data-en="Connect with clients, share your skills, and discover freelance opportunities — starting in Ethiopia and open to everyone." data-am="ከደንበኞች ጋር ይገናኙ፣ ችሎታዎን ያካፍሉ፣ የፍሪላንስ የሥራ ዕድሎችን ያግኙ። ከኢትዮጵያ ጀምሮ ለሁሉም ክፍት ነው።">Connect with clients, share your skills, and discover freelance opportunities — starting in Ethiopia and open to everyone.</p>
+  <a class="btn" style="background:var(--gold);color:#20382e" href="#jobs" data-en="Explore opportunities" data-am="የሥራ ዕድሎችን ይመልከቱ">Explore opportunities</a>
+  <a class="btn secondary" href="#join" data-en="Get started" data-am="ይጀምሩ">Get started</a>
+ </div>
+ <div class="hero-card">
+  <h3 data-en="A place for skills to grow" data-am="ችሎታዎች የሚያድጉበት መድረክ">A place for skills to grow</h3>
+  <div class="stat"><span data-en="For freelancers" data-am="ለፍሪላንሰሮች">For freelancers</span><b>✓</b></div>
+  <div class="stat"><span data-en="For clients" data-am="ለደንበኞች">For clients</span><b>✓</b></div>
+  <div class="stat"><span data-en="Amharic + English" data-am="አማርኛ + እንግሊዝኛ">Amharic + English</span><b>✓</b></div>
+  <div class="stat"><span data-en="Open worldwide" data-am="በዓለም ዙሪያ ክፍት">Open worldwide</span><b>✓</b></div>
+ </div>
+</div></div>
+<section>
+ <h2 class="section-title" data-en="Explore categories" data-am="የሥራ ዘርፎችን ይመልከቱ">Explore categories</h2>
+ <p class="sub" data-en="Find work that matches what you can do." data-am="ከችሎታዎ ጋር የሚስማማ ሥራ ያግኙ።">Find work that matches what you can do.</p>
+ <div class="grid">
+  <div class="tile"><div class="emoji">💻</div><h3 data-en="Technology" data-am="ቴክኖሎጂ">Technology</h3><p data-en="Websites, software, data" data-am="ድረ-ገጽ፣ ሶፍትዌር፣ ዳታ">Websites, software, data</p></div>
+  <div class="tile"><div class="emoji">🎨</div><h3 data-en="Design" data-am="ዲዛይን">Design</h3><p data-en="Graphics, logos, branding" data-am="ግራፊክስ፣ ሎጎ፣ ብራንዲንግ">Graphics, logos, branding</p></div>
+  <div class="tile"><div class="emoji">✍️</div><h3 data-en="Writing & Translation" data-am="ጽሑፍ እና ትርጉም">Writing & Translation</h3><p data-en="Articles, editing, languages" data-am="ጽሑፎች፣ ኤዲቲንግ፣ ቋንቋዎች">Articles, editing, languages</p></div>
+  <div class="tile"><div class="emoji">🎬</div><h3 data-en="Video & Media" data-am="ቪዲዮ እና ሚዲያ">Video & Media</h3><p data-en="Video editing, content" data-am="ቪዲዮ ኤዲቲንግ፣ ይዘት ፈጠራ">Video editing, content</p></div>
+  <div class="tile"><div class="emoji">📊</div><h3 data-en="Business" data-am="ቢዝነስ">Business</h3><p data-en="Virtual assistance, research" data-am="ቨርቹዋል አሲስታንት፣ ጥናት">Virtual assistance, research</p></div>
+  <div class="tile"><div class="emoji">🏗️</div><h3 data-en="Engineering" data-am="ኢንጂነሪንግ">Engineering</h3><p data-en="CAD, estimates, technical work" data-am="CAD፣ ግምት፣ ቴክኒካዊ ሥራ">CAD, estimates, technical work</p></div>
+ </div>
+</section>
+<section id="jobs">
+ <h2 class="section-title" data-en="Example opportunities" data-am="የሥራ ምሳሌዎች">Example opportunities</h2>
+ <p class="sub" data-en="These are sample listings to demonstrate the design, not live vacancies." data-am="እነዚህ የዲዛይን ምሳሌዎች ናቸው፤ እውነተኛ የሥራ ማስታወቂያዎች አይደሉም።">These are sample listings to demonstrate the design, not live vacancies.</p>
+ <div class="jobs">
+  <article class="job"><div class="jobtop"><h3 data-en="Design a business logo" data-am="የንግድ ሎጎ ዲዛይን">Design a business logo</h3><span class="tag">Design</span></div><p data-en="Create a clean logo for a small local business." data-am="ለአንድ አነስተኛ የአካባቢ ንግድ ጥሩ ሎጎ ይሥሩ።">Create a clean logo for a small local business.</p><div class="pay">Budget: To be agreed</div></article>
+  <article class="job"><div class="jobtop"><h3 data-en="Edit short social videos" data-am="አጫጭር የማህበራዊ ሚዲያ ቪዲዮዎችን ኤዲት ማድረግ">Edit short social videos</h3><span class="tag">Video</span></div><p data-en="Trim clips and add captions for social media." data-am="ቪዲዮዎችን ቆርጠው ጽሑፍ ይጨምሩ።">Trim clips and add captions for social media.</p><div class="pay">Budget: To be agreed</div></article>
+ </div>
+</section>
+<section id="join">
+ <div class="cta">
+  <h2 data-en="Your next opportunity starts here." data-am="ቀጣዩ የሥራ ዕድልዎ ከዚህ ይጀምራል።">Your next opportunity starts here.</h2>
+  <p class="sub" data-en="Mindosu is being built. Join the community when registration becomes available." data-am="Mindosu በግንባታ ላይ ነው። ምዝገባ ሲከፈት ማህበረሰቡን ይቀላቀሉ።">Mindosu is being built. Join the community when registration becomes available.</p>
+  <button class="primary" onclick="alert(currentLang==='en'?'Registration is not active in this demo yet.':'በዚህ ሙከራ ላይ ምዝገባ ገና አልተጀመረም።')" data-en="Registration coming soon" data-am="ምዝገባ በቅርቡ ይጀምራል">Registration coming soon</button>
+  <div class="note" data-en="Demo website only — no real accounts, payments, job applications, or database are connected yet." data-am="የሙከራ ድረ-ገጽ ብቻ ነው፤ እውነተኛ አካውንት፣ ክፍያ፣ የሥራ ማመልከቻ ወይም ዳታቤዝ ገና አልተገናኘም።">Demo website only — no real accounts, payments, job applications, or database are connected yet.</div>
+ </div>
+</section>
+</main>
+<footer><div class="logo" style="color:white">MINDO<span>SU</span></div><p data-en="Work Together, Earn Together." data-am="በጋራ እንሥራ፣ በጋራ እንደግ።">Work Together, Earn Together.</p><small>© 2026 Mindosu. <span data-en="All rights reserved." data-am="መብቱ በሕግ የተጠበቀ ነው።">All rights reserved.</span></small></footer>
+<script>
+let currentLang='en';
+function toggleLanguage(){
+ currentLang=currentLang==='en'?'am':'en';
+ document.documentElement.lang=currentLang;
+ document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[currentLang]});
+ document.getElementById('languageButton').textContent=currentLang==='en'?'አማርኛ':'English';
+}
+</script>
+</body></html>
